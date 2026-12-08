@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Connect Four/Connect Four.vcxproj" Id="7a023e92-7849-460f-b0a1-d77798cc2e3a" />
+</Solution>
